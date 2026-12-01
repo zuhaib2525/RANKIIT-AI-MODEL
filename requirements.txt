@@ -1,0 +1,13 @@
+# Install a CUDA-enabled PyTorch build appropriate for your training image first.
+# Tested versions should be recorded in run_metadata.json after a successful run.
+torch>=2.5
+transformers>=4.48,<6
+peft>=0.14
+accelerate>=1.2
+bitsandbytes>=0.45
+tokenizers>=0.21
+safetensors>=0.5
+numpy>=1.26
+tqdm>=4.66
+pytest>=8.0
+huggingface_hub>=0.27

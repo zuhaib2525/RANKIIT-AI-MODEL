@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+.DS_Store
+data/train.jsonl
+data/valid.jsonl
+data/test.jsonl
+data/raw/
+ outputs/**
+ !outputs/.gitkeep
+ wandb/

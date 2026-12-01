@@ -1,0 +1,1 @@
+{"id":"smoke-valid-001","question":"Find the roots of x^2 - 5x + 6 = 0.","solution":"Factor the quadratic as (x - 2)(x - 3) = 0. Hence the roots are 2 and 3.","final_answer":"2, 3","subject":"Mathematics","topic":"Quadratic equations","difficulty":2,"source":"original smoke-test example","rights_basis":"original demonstration content"}
